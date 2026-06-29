@@ -67,6 +67,6 @@
         "*.sln": "*.csproj",
         "*.slnx": "*.csproj"
     },
-    "dotnet.defaultSolution": "Sudoko.slnx",
+    "dotnet.defaultSolution": "sudoko.slnx",
     "dotnet.enableWorkspaceBasedDevelopment": false
 }
